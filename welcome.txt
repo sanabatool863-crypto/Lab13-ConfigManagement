@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to Medicine Finder - User Registration
+=======
+Welcome to Medicine Finder - User Login
+>>>>>>> conflict-B
